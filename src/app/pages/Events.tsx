@@ -12,7 +12,7 @@ export function Events() {
         <div className="absolute inset-0">
           <img 
             src={images.events.livePerformance}
-            alt="Upcoming Events"
+            alt="Maphaphela Lounge events archive"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-black/60" />
@@ -22,11 +22,11 @@ export function Events() {
           <div className="flex items-center gap-3 mb-4">
             <Calendar className="w-12 h-12 text-amber-400" />
             <h1 className="text-5xl md:text-6xl font-bold text-white">
-              Upcoming <span className="text-amber-400">Events</span>
+              Events <span className="text-amber-400">Archive</span>
             </h1>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl">
-            Don't miss out on the hottest entertainment in Ga-Motle! Check out our lineup of amazing artists and events.
+            A look back at the posters, artists, and event moments that helped shape the Maphaphela Lounge experience.
           </p>
         </div>
       </section>
@@ -36,23 +36,23 @@ export function Events() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">
-              Featured Event
+              Featured Poster
             </h2>
-            <p className="text-gray-400">The event you can't miss!</p>
+            <p className="text-gray-400">A standout poster from our past event collection.</p>
           </div>
           
           <EventCard {...featuredEvent} featured />
         </div>
       </section>
 
-      {/* Upcoming Events Grid */}
+      {/* Past Events Grid */}
       <section className="py-20 bg-neutral-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">
-              Coming Soon
+              Past Events
             </h2>
-            <p className="text-gray-400">A curated poster wall of crowd favorites, launch nights, birthday takeovers, and amapiano energy.</p>
+            <p className="text-gray-400">A curated poster wall of crowd favorites, launch nights, birthday takeovers, and amapiano energy from previous events.</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -67,10 +67,10 @@ export function Events() {
       <section className="py-20 bg-gradient-to-r from-amber-600 via-amber-500 to-amber-600">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">
-            Want to Reserve a Table?
+            Planning the Next Event?
           </h2>
           <p className="text-lg text-black/80 mb-8">
-            Call us to book your spot for any of our upcoming events. Tables fill up fast!
+            Call us for bookings, upcoming event info, and table reservations at Maphaphela Lounge.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 
@@ -82,7 +82,7 @@ export function Events() {
             </a>
           </div>
           <p className="text-sm text-black/70 mt-6">
-            Walk-ins welcome, but reservations are recommended for weekend events
+            Weekend reservations are recommended when new events are announced
           </p>
         </div>
       </section>

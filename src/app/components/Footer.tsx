@@ -60,7 +60,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               <li><Link to="/" className="text-gray-400 hover:text-amber-400">Home</Link></li>
               <li><Link to="/about" className="text-gray-400 hover:text-amber-400">About Us</Link></li>
-              <li><Link to="/events" className="text-gray-400 hover:text-amber-400">Upcoming Events</Link></li>
+              <li><Link to="/events" className="text-gray-400 hover:text-amber-400">Events</Link></li>
               <li><Link to="/menu" className="text-gray-400 hover:text-amber-400">Menu</Link></li>
               <li><Link to="/services" className="text-gray-400 hover:text-amber-400">Services</Link></li>
             </ul>

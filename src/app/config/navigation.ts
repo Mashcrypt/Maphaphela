@@ -9,7 +9,7 @@ export interface NavItem {
 export const navigation: NavItem[] = [
   { name: "Home", path: "/", icon: Home },
   { name: "About", path: "/about", icon: Building2 },
-  { name: "Upcoming Events", path: "/events", icon: Calendar },
+  { name: "Events", path: "/events", icon: Calendar },
   { name: "Menu", path: "/menu", icon: UtensilsCrossed },
   { name: "Order Kotas", path: "/order-kotas", icon: ShoppingBag },
   { name: "Services", path: "/services", icon: Building2 },
