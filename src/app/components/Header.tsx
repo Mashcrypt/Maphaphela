@@ -11,9 +11,9 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/8 bg-black/75 backdrop-blur-xl">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-20 items-center justify-between">
-          <Link to="/" className="flex items-center gap-3">
-            <div className="h-12 w-12 overflow-hidden rounded-full border border-amber-500/40 bg-white/5 shadow-[0_0_30px_rgba(245,158,11,0.15)]">
+        <div className="flex h-[4.5rem] items-center justify-between sm:h-20">
+          <Link to="/" className="flex items-center gap-2.5 sm:gap-3">
+            <div className="h-10 w-10 overflow-hidden rounded-full border border-amber-500/40 bg-white/5 shadow-[0_0_30px_rgba(245,158,11,0.15)] sm:h-12 sm:w-12">
               <img
                 src={images.brand.logo}
                 alt="Maphaphela Lounge logo"
@@ -21,8 +21,8 @@ export function Header() {
               />
             </div>
             <div className="flex flex-col leading-none">
-              <span className="text-[1.7rem] font-bold text-amber-300">Maphaphela</span>
-              <span className="text-[0.68rem] tracking-[0.42em] text-white/55">LOUNGE</span>
+              <span className="text-[1.15rem] font-bold text-amber-300 sm:text-[1.7rem]">Maphaphela</span>
+              <span className="text-[0.5rem] tracking-[0.34em] text-white/55 sm:text-[0.68rem] sm:tracking-[0.42em]">LOUNGE</span>
             </div>
           </Link>
 
@@ -62,7 +62,7 @@ export function Header() {
             className="rounded-full border border-white/10 bg-white/5 p-2 text-white md:hidden"
             aria-label="Toggle navigation menu"
           >
-            {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
       </div>

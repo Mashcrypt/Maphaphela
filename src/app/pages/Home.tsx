@@ -97,7 +97,7 @@ export function Home() {
   return (
     <div className="bg-neutral-950">
       {/* Hero Section */}
-      <section className="relative h-[90vh] min-h-[600px] flex items-center">
+      <section className="relative flex min-h-[720px] items-start sm:h-[90vh] sm:min-h-[600px] sm:items-center">
         <div className="absolute inset-0">
           <img 
             src={images.hero.venueExterior}
@@ -121,30 +121,30 @@ export function Home() {
           </div>
         </div>
         
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-0 lg:px-8">
           <div className="max-w-3xl">
-            <div className="mb-6 inline-flex items-center gap-3 rounded-full border border-amber-500/30 bg-black/35 px-4 py-2 backdrop-blur-sm">
+            <div className="mb-5 inline-flex max-w-full items-center gap-2.5 rounded-[1.4rem] border border-amber-500/30 bg-black/35 px-3 py-2 backdrop-blur-sm sm:mb-6 sm:gap-3 sm:rounded-full sm:px-4">
               <img
                 src={images.brand.logo}
                 alt="Maphaphela Lounge emblem"
-                className="h-10 w-10 rounded-full object-cover"
+                className="h-9 w-9 rounded-full object-cover sm:h-10 sm:w-10"
               />
               <div className="text-left">
-                <p className="text-xs uppercase tracking-[0.3em] text-amber-300">Official Venue Mark</p>
-                <p className="text-sm text-white/80">Maphaphela Lounge, Ga-Motle</p>
+                <p className="text-[0.62rem] uppercase tracking-[0.22em] text-amber-300 sm:text-xs sm:tracking-[0.3em]">Official Venue Mark</p>
+                <p className="text-sm text-white/80 sm:text-sm">Maphaphela Lounge, Ga-Motle</p>
               </div>
             </div>
-            <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+            <h1 className="mb-5 text-[3.2rem] font-bold leading-[0.95] text-white sm:mb-6 sm:text-5xl sm:leading-tight md:text-7xl">
               Good Music, Great Food,{" "}
               <span className="text-amber-400">Safe Vibes</span>
             </h1>
-            <p className="text-xl md:text-2xl text-gray-300 mb-8">
+            <p className="mb-7 max-w-[22rem] text-lg leading-9 text-gray-300 sm:mb-8 sm:max-w-2xl sm:text-xl md:text-2xl">
               Welcome to Maphaphela Lounge - your go-to destination for live events, tasty food, affordable drinks, and safe weekend vibes.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link 
                 to="/events" 
-                className="bg-amber-500 hover:bg-amber-600 text-black font-semibold py-4 px-8 rounded-lg text-center transition-colors inline-flex items-center justify-center gap-2"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-amber-500 px-8 py-4 text-center font-semibold text-black transition-colors hover:bg-amber-600 sm:w-auto sm:rounded-lg"
               >
                 View Events Archive
                 <ArrowRight className="w-5 h-5" />
@@ -153,13 +153,13 @@ export function Home() {
                 href={contact.whatsAppBookingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold py-4 px-8 rounded-lg text-center transition-colors inline-flex items-center justify-center gap-2"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white/10 px-8 py-4 text-center font-semibold text-white transition-colors hover:bg-white/20 sm:w-auto sm:rounded-lg"
               >
                 <MessageCircle className="w-5 h-5" />
                 WhatsApp Us
               </a>
             </div>
-            <div className="mt-10 grid max-w-2xl grid-cols-1 gap-3 text-sm text-white/78 sm:grid-cols-3">
+            <div className="mt-8 grid max-w-2xl grid-cols-1 gap-3 text-sm text-white/78 sm:mt-10 sm:grid-cols-3">
               <div className="rounded-2xl border border-white/10 bg-white/[0.05] px-4 py-3 backdrop-blur-sm">
                 Live weekend events
               </div>
