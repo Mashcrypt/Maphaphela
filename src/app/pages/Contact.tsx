@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { images, contact } from "../config/images";
-import { MapPin, Phone, Mail, Clock, Send } from "lucide-react";
+import { buildWhatsAppUrl, images, contact } from "../config/images";
+import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 
 export function Contact() {
   const [formData, setFormData] = useState({
@@ -12,8 +12,18 @@ export function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // In a real application, this would send the form data to a server
-    alert("Thank you for your message! We'll get back to you soon.");
+    const whatsAppMessage = [
+      "Hello Maphaphela Lounge,",
+      "",
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      `Phone: ${formData.phone || "Not provided"}`,
+      "",
+      "Message:",
+      formData.message,
+    ].join("\n");
+
+    window.open(buildWhatsAppUrl(whatsAppMessage), "_blank", "noopener,noreferrer");
     setFormData({ name: "", email: "", phone: "", message: "" });
   };
 
@@ -125,6 +135,15 @@ export function Contact() {
               {/* Quick Actions */}
               <div className="flex flex-col sm:flex-row gap-4">
                 <a 
+                  href={contact.whatsAppBookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 bg-green-600 hover:bg-green-500 text-white font-semibold py-3 px-6 rounded-lg text-center transition-colors inline-flex items-center justify-center gap-2"
+                >
+                  <MessageCircle className="w-5 h-5" />
+                  WhatsApp Booking
+                </a>
+                <a 
                   href={`tel:${contact.phone}`}
                   className="flex-1 bg-amber-500 hover:bg-amber-600 text-black font-semibold py-3 px-6 rounded-lg text-center transition-colors"
                 >
@@ -144,7 +163,10 @@ export function Contact() {
             {/* Contact Form */}
             <div>
               <div className="bg-neutral-800 rounded-lg p-8 border border-amber-600/20">
-                <h2 className="text-2xl font-bold text-white mb-6">Send Us a Message</h2>
+                <h2 className="text-2xl font-bold text-white mb-3">Send Us a WhatsApp Message</h2>
+                <p className="mb-6 text-sm text-gray-400">
+                  Fill in your details and we will open WhatsApp with your message pre-filled, ready to send.
+                </p>
                 
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
@@ -212,10 +234,10 @@ export function Contact() {
 
                   <button
                     type="submit"
-                    className="w-full bg-amber-500 hover:bg-amber-600 text-black font-semibold py-3 px-6 rounded-lg transition-colors flex items-center justify-center gap-2"
+                    className="w-full bg-green-600 hover:bg-green-500 text-white font-semibold py-3 px-6 rounded-lg transition-colors flex items-center justify-center gap-2"
                   >
-                    <Send className="w-5 h-5" />
-                    Send Message
+                    <MessageCircle className="w-5 h-5" />
+                    Continue on WhatsApp
                   </button>
                 </form>
               </div>

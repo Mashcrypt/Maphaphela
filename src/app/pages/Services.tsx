@@ -1,4 +1,4 @@
-import { images } from "../config/images";
+import { contact, images } from "../config/images";
 import {
   Check,
   Droplets,
@@ -236,14 +236,16 @@ export function Services() {
             Ready to Experience Our Services?
           </h2>
           <p className="mb-8 text-lg text-black/80">
-            Visit us today or call to learn more about what we offer
+            Visit us today or message us on WhatsApp to learn more about what we offer
           </p>
           <div className="flex flex-col justify-center gap-4 sm:flex-row">
             <a
-              href="tel:067 290 8013"
+              href={contact.whatsAppBookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg bg-black px-8 py-4 font-semibold text-white transition-colors hover:bg-neutral-900"
             >
-              Call Us: 067 290 8013
+              WhatsApp Us
             </a>
           </div>
         </div>

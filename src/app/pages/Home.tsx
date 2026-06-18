@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { ArrowRight, Calendar, UtensilsCrossed, ShoppingBag, Music, Shield, Droplets, MapPin, Phone } from "lucide-react";
+import { ArrowRight, Calendar, UtensilsCrossed, ShoppingBag, Music, Shield, Droplets, MapPin, MessageCircle } from "lucide-react";
 import {
   Carousel,
   CarouselContent,
@@ -146,15 +146,17 @@ export function Home() {
                 to="/events" 
                 className="bg-amber-500 hover:bg-amber-600 text-black font-semibold py-4 px-8 rounded-lg text-center transition-colors inline-flex items-center justify-center gap-2"
               >
-                View Upcoming Events
+                View Events Archive
                 <ArrowRight className="w-5 h-5" />
               </Link>
               <a 
-                href={`tel:${contact.phone}`}
+                href={contact.whatsAppBookingUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold py-4 px-8 rounded-lg text-center transition-colors inline-flex items-center justify-center gap-2"
               >
-                <Phone className="w-5 h-5" />
-                Call Now
+                <MessageCircle className="w-5 h-5" />
+                WhatsApp Us
               </a>
             </div>
             <div className="mt-10 grid max-w-2xl grid-cols-1 gap-3 text-sm text-white/78 sm:grid-cols-3">
@@ -440,7 +442,7 @@ export function Home() {
             Ready to Experience Maphaphela?
           </h2>
           <p className="text-xl text-black/80 mb-8">
-            Check out our upcoming events, explore the menu, or visit us today!
+            Explore our event archive, browse the menu, or visit us today!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link 
@@ -448,7 +450,7 @@ export function Home() {
               className="bg-black hover:bg-neutral-900 text-white font-semibold py-4 px-8 rounded-lg inline-flex items-center justify-center gap-2 transition-colors"
             >
               <Calendar className="w-5 h-5" />
-              View Upcoming Events
+              View Events Archive
             </Link>
             <a 
               href={contact.googleMapsUrl}

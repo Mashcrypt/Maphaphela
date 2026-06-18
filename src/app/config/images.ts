@@ -122,9 +122,25 @@ export const images = {
  * Business Contact Information
  * Update these details if your contact information changes
  */
+const whatsAppNumber = "27672908013";
+
+export function buildWhatsAppUrl(message?: string) {
+  const baseUrl = `https://wa.me/${whatsAppNumber}`;
+  if (!message) {
+    return baseUrl;
+  }
+
+  return `${baseUrl}?text=${encodeURIComponent(message)}`;
+}
+
 export const contact = {
   phone: "067 290 8013",
   address: "M35, Ga-Motle, Southpan Road, Sekampaneng",
   googleMapsCode: "J3VC+V8 Ga-Motle",
   googleMapsUrl: "https://maps.google.com/?q=J3VC+V8+Ga-Motle",
+  whatsAppNumber,
+  whatsAppUrl: buildWhatsAppUrl(),
+  whatsAppBookingUrl: buildWhatsAppUrl(
+    "Hello Maphaphela Lounge, I would like to book a table. Please share availability.",
+  ),
 };

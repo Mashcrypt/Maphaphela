@@ -1,8 +1,8 @@
 import { EventCard } from "../components/EventCard";
 import { EventSubscriptionSection } from "../components/EventSubscriptionSection";
-import { images } from "../config/images";
+import { contact, images } from "../config/images";
 import { featuredEvent, upcomingEvents } from "../config/events";
-import { Calendar } from "lucide-react";
+import { Calendar, MessageCircle, Phone } from "lucide-react";
 
 export function Events() {
   return (
@@ -70,15 +70,24 @@ export function Events() {
             Planning the Next Event?
           </h2>
           <p className="text-lg text-black/80 mb-8">
-            Call us for bookings, upcoming event info, and table reservations at Maphaphela Lounge.
+            Message us on WhatsApp for bookings, upcoming event info, and table reservations at Maphaphela Lounge.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 
-              href="tel:067 290 8013"
+              href={contact.whatsAppBookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-black hover:bg-neutral-900 text-white font-semibold py-4 px-8 rounded-lg inline-flex items-center justify-center gap-2 transition-colors"
             >
-              <Calendar className="w-5 h-5" />
-              Call to Reserve: 067 290 8013
+              <MessageCircle className="w-5 h-5" />
+              Book on WhatsApp
+            </a>
+            <a 
+              href={`tel:${contact.phone}`}
+              className="bg-black/15 hover:bg-black/25 text-black font-semibold py-4 px-8 rounded-lg inline-flex items-center justify-center gap-2 transition-colors"
+            >
+              <Phone className="w-5 h-5" />
+              Call {contact.phone}
             </a>
           </div>
           <p className="text-sm text-black/70 mt-6">

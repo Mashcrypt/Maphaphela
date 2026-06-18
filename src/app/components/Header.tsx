@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router";
 import { navigation } from "../config/navigation";
-import { Menu, X, Phone, MapPin } from "lucide-react";
+import { Menu, X, Phone, MapPin, MessageCircle } from "lucide-react";
 import { useState } from "react";
 import { contact, images } from "../config/images";
 
@@ -11,9 +11,6 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/8 bg-black/75 backdrop-blur-xl">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="hidden items-center justify-between border-b border-white/8 py-2 text-sm md:flex">
-        </div>
-
         <div className="flex h-20 items-center justify-between">
           <Link to="/" className="flex items-center gap-3">
             <div className="h-12 w-12 overflow-hidden rounded-full border border-amber-500/40 bg-white/5 shadow-[0_0_30px_rgba(245,158,11,0.15)]">
@@ -50,11 +47,13 @@ export function Header() {
 
           <div className="hidden md:block">
             <a
-              href={`tel:${contact.phone}`}
+              href={contact.whatsAppBookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-amber-500 px-5 py-2.5 text-sm font-semibold text-black shadow-[0_10px_30px_rgba(245,158,11,0.18)] hover:bg-amber-400"
             >
-              <Phone className="h-4 w-4" />
-              Reserve Now
+              <MessageCircle className="h-4 w-4" />
+              WhatsApp Booking
             </a>
           </div>
 
@@ -91,6 +90,15 @@ export function Header() {
               );
             })}
             <div className="space-y-3 border-t border-white/8 pt-4">
+              <a
+                href={contact.whatsAppBookingUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-sm text-amber-300"
+              >
+                <MessageCircle className="h-4 w-4" />
+                WhatsApp Booking
+              </a>
               <a
                 href={`tel:${contact.phone}`}
                 className="flex items-center gap-3 text-sm text-amber-300"
